@@ -16,7 +16,7 @@ import 'package:libralink/noDuesScreen.dart';
 import 'package:libralink/profile.dart';
 import 'package:libralink/return.dart';
 import 'package:libralink/routes/mapping.dart';
-
+import 'responsive_wrapper.dart';
 import 'Screens/Auth/signup_screen.dart';
 
 // Instantiate navigatorKey
@@ -24,8 +24,16 @@ final navigatorKey = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-  await FirebaseApi().initNotifications();
+  print("Starting app initialization...");
+  try{
+    await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+     await FirebaseApi().initNotifications();
+     print("Services initialized successfully.");
+  }catch(e){
+     print("ERROR during initialization: $e");
+  }
+    print("Running the app.");
+  
   runApp(const MyApp());
 }
 
@@ -35,6 +43,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+        builder: (context, child) {
+        return ResponsiveWrapper(child: child!);
+      },
       debugShowCheckedModeBanner: false,
       navigatorKey: navigatorKey,
       routes: {

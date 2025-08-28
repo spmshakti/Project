@@ -123,11 +123,16 @@ class _AddbookState extends State<Addbook> {
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0.0,
-        leading: Icon(
-          Icons.arrow_back,
-          color: Colors.black,
-          size: 25,
-        ),
+      leading: GestureDetector(
+  onTap: () {
+    Navigator.pop(context); // Go back to previous page
+  },
+  child: Icon(
+    Icons.arrow_back,
+    color: Colors.black,
+    size: 25,
+  ),
+),
         title: Text(
           "Add Books",
           style: TextStyle(

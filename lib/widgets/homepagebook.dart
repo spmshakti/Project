@@ -57,16 +57,16 @@ class MyListItem extends StatelessWidget {
       elevation: 0.0,
       color: Color.fromARGB(255, 235, 233, 233),
       child: Row(
-        mainAxisAlignment: MainAxisAlignment.start,
+        mainAxisAlignment: MainAxisAlignment.spaceAround,
         children: [
-          Spacer(flex: 1),
+          // Spacer(flex: 1),
           SizedBox(
               child: Icon(
             Icons.circle_outlined,
             color: Color(0xff64748B),
             size: 25,
           )),
-          Spacer(flex: 1),
+          // Spacer(flex: 1),
           Container(
             alignment: Alignment.centerLeft,
             // color: Colors.amber,
@@ -82,7 +82,7 @@ class MyListItem extends StatelessWidget {
                   ),
                   child: Text(
                     this.date,
-                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.w500),
+                    style: TextStyle(fontSize: 15, fontWeight: FontWeight.w500),
                   ),
                 ),
                 Padding(
@@ -95,9 +95,9 @@ class MyListItem extends StatelessWidget {
               ],
             ),
           ),
-          SizedBox(width: screenSize.width * 0.15),
+          // SizedBox(width: screenSize.width * 0.15),
 
-          Spacer(flex: 4),
+          // Spacer(flex: 4),
           // Right side with the image
           Container(
             child: Align(
@@ -110,7 +110,7 @@ class MyListItem extends StatelessWidget {
               ),
             ),
           ),
-          Spacer(flex: 1)
+          // Spacer(flex: 1)
         ],
       ),
     );

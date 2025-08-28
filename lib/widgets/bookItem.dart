@@ -38,7 +38,8 @@ class buildBookItem extends StatelessWidget {
                           Text(
                             book['title'],
                             style: TextStyle(
-                                fontSize: 15, fontWeight: FontWeight.bold),
+                                // fontSize: 15,
+                                 fontWeight: FontWeight.bold),
                           ),
                           SizedBox(
                             height: MediaQuery.of(context).size.height * 0.005,
@@ -83,12 +84,16 @@ class buildBookItem extends StatelessWidget {
                           // '${book['remaining_days']}',
                           '$remainingDays',
                           style:
-                              TextStyle(fontSize: 20, color: Color(0xffFF693D)),
+                              TextStyle(
+                                // fontSize: 20,
+                               color: Color(0xffFF693D)),
                         ),
                         Text(
                           'days',
                           style:
-                              TextStyle(fontSize: 12, color: Color(0xffFF693D)),
+                              TextStyle(
+                                // fontSize: 12,
+                               color: Color(0xffFF693D)),
                         ),
                         // Text(
                         //   'left',

@@ -13,7 +13,7 @@ class IssuedBookPg extends StatelessWidget {
           AsyncSnapshot<QuerySnapshot<Map<String, dynamic>>> snapshot) {
         if (snapshot.hasData) {
           return ListView.builder(
-              padding: EdgeInsets.all(0),
+              padding: EdgeInsets.all(15),
               itemCount: snapshot.data?.docs.length,
               itemBuilder: (context, index) {
                 var user_data = snapshot.data!.docs[index].data();

@@ -66,7 +66,7 @@ class _ProfilePageState extends State<ProfilePage> {
         'username': usernameController.text,
         'contact': contactNumberController.text,
         'email': emailAddressController.text,
-        //'password': passwordController.text,
+        'password': passwordController.text,
         'Id': idCardImageUrl,
         'uid': user?.uid,
         'Profile':profilepicUrl,
